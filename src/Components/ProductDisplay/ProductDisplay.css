@@ -1,0 +1,25 @@
+.productdisplay { display: flex; gap: 60px; padding: 30px 60px; }
+.productdisplay-left { display: flex; gap: 16px; }
+.productdisplay-img-list { display: flex; flex-direction: column; gap: 16px; }
+.productdisplay-img-list img { height: 110px; width: 80px; object-fit: cover; border-radius: 8px; cursor: pointer; border: 2px solid transparent; }
+.productdisplay-img-list img:hover { border-color: #ff4141; }
+.productdisplay-main-img { width: 420px; height: 560px; object-fit: cover; border-radius: 12px; }
+.productdisplay-right { flex: 1; }
+.productdisplay-right h1 { font-size: 28px; font-weight: 700; margin-bottom: 12px; }
+.productdisplay-right-stars { display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+.productdisplay-right-stars img { width: 18px; }
+.productdisplay-right-stars p { font-size: 14px; color: #777; }
+.productdisplay-right-prices { display: flex; gap: 24px; align-items: center; margin-bottom: 24px; }
+.productdisplay-right-price-old { font-size: 20px; color: #aaa; text-decoration: line-through; }
+.productdisplay-right-price-new { font-size: 30px; font-weight: 700; color: #ff4141; }
+.productdisplay-right-description { font-size: 15px; color: #6b6b6b; line-height: 1.8; margin-bottom: 24px; }
+.productdisplay-right-size h1 { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+.productdisplay-right-sizes { display: flex; gap: 12px; margin-bottom: 28px; }
+.productdisplay-right-sizes div { padding: 12px 18px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; font-weight: 500; cursor: pointer; }
+.productdisplay-right-sizes div:hover, .size-selected { background: #ff4141; color: #fff; border-color: #ff4141; }
+.productdisplay-right-buttons { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.productdisplay-right-buttons button { padding: 18px 40px; border-radius: 40px; font-size: 16px; font-weight: 600; cursor: pointer; border: none; width: fit-content; }
+.productdisplay-right-buttons button:first-child { background: #ff4141; color: #fff; }
+.wishlist-btn { background: #fff !important; color: #ff4141 !important; border: 2px solid #ff4141 !important; }
+.productdisplay-right-category { font-size: 14px; color: #777; margin-bottom: 8px; }
+.productdisplay-right-category span { font-weight: 600; color: #333; }

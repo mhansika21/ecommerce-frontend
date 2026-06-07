@@ -1,0 +1,33 @@
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #fce4ff 0%, #e0b3ff 100%);
+  margin: 60px;
+  border-radius: 20px;
+}
+.newsletter h1 { font-size: 40px; font-weight: 700; color: #454545; text-align: center; }
+.newsletter p { font-size: 18px; font-weight: 400; color: #454545; }
+.newsletter-input { display: flex; align-items: center; }
+.newsletter-input input {
+  width: 400px;
+  height: 60px;
+  padding: 0 20px;
+  border: 1px solid #e3e3e3;
+  border-radius: 80px 0 0 80px;
+  font-size: 16px;
+  outline: none;
+}
+.newsletter-input button {
+  width: 200px;
+  height: 60px;
+  background: #ff4141;
+  color: #fff;
+  border: none;
+  border-radius: 0 80px 80px 0;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}

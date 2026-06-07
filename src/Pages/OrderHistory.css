@@ -1,0 +1,29 @@
+.orders-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.orders-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.order-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.order-card h3 {
+  color: #ff4141;
+}
+
+.order-address {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f7f7f7;
+  border-radius: 8px;
+}

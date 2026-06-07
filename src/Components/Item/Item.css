@@ -1,0 +1,7 @@
+.item { width: 250px; cursor: pointer; }
+.item img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; transition: 0.3s; }
+.item img:hover { transform: scale(1.02); }
+.item p { margin: 10px 0 6px; font-size: 14px; font-weight: 500; color: #333; }
+.item-prices { display: flex; gap: 14px; align-items: center; }
+.item-price-new { font-size: 18px; font-weight: 700; color: #ff4141; }
+.item-price-old { font-size: 14px; color: #aaa; text-decoration: line-through; }

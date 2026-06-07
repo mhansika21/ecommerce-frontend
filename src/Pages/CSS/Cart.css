@@ -1,0 +1,27 @@
+.checkout-btn {
+  background: #ff4141;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 300px;
+}
+
+.checkout-btn:hover {
+  background: #e63a3a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 65, 65, 0.3);
+}
+
+.checkout-btn:active {
+  transform: scale(0.98);
+}
+button:active {
+  transform: scale(0.97);
+  filter: brightness(1.2);
+}

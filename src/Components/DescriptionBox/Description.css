@@ -1,0 +1,7 @@
+.descriptionbox { margin: 60px; }
+.descriptionbox-navigator { display: flex; }
+.descriptionbox-nav-box { display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; width: 171px; height: 70px; border: 1px solid #d0d0d0; cursor: pointer; }
+.descriptionbox-nav-box.active { background: #ff4141; color: #fff; border: none; }
+.descriptionbox-nav-box.fade { color: #555; }
+.descriptionbox-description { border: 1px solid #d0d0d0; padding: 40px; font-size: 15px; color: #4a4a4a; line-height: 1.9; }
+.reviews { display: flex; flex-direction: column; gap: 12px; }

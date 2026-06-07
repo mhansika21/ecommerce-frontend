@@ -1,0 +1,4 @@
+.new-collections { display: flex; flex-direction: column; align-items: center; padding: 40px 60px; }
+.new-collections h1 { font-size: 46px; font-weight: 700; color: #171717; }
+.new-collections hr { width: 200px; height: 6px; background: #252525; border-radius: 10px; border: none; margin: 10px 0 40px; }
+.collections { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; }

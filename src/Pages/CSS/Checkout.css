@@ -1,0 +1,53 @@
+.checkout {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.checkout h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* INPUT FIELDS */
+.checkout input,
+.checkout textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.checkout input:focus,
+.checkout textarea:focus {
+  border-color: #ff4141;
+  box-shadow: 0 0 0 2px rgba(255,65,65,0.15);
+}
+
+/* BUTTON */
+.checkout button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #ff4141;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout button:hover {
+  background: #e53939;
+  transform: translateY(-2px);
+}

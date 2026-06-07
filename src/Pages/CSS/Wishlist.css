@@ -1,0 +1,13 @@
+.wishlist { padding: 40px 60px; }
+.wishlist h1 { font-size: 36px; font-weight: 700; margin-bottom: 30px; }
+.wishlist-empty { text-align: center; padding: 60px; }
+.wishlist-empty p { font-size: 18px; color: #777; margin-bottom: 20px; }
+.wishlist-empty button { padding: 14px 30px; background: #ff4141; color: #fff; border: none; border-radius: 30px; font-size: 15px; cursor: pointer; }
+.wishlist-items { display: flex; flex-direction: column; gap: 16px; }
+.wishlist-item { display: flex; align-items: center; gap: 20px; padding: 16px; border: 1px solid #eee; border-radius: 12px; }
+.wishlist-item img { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; }
+.wishlist-item-info { flex: 1; }
+.wishlist-item-name { font-size: 15px; font-weight: 500; margin-bottom: 6px; }
+.wishlist-item-price { font-size: 16px; font-weight: 700; color: #ff4141; }
+.wishlist-item button { padding: 8px 16px; background: #fff; color: #ff4141; border: 1px solid #ff4141; border-radius: 20px; cursor: pointer; }
+.wishlist-item button:hover { background: #ff4141; color: #fff; }

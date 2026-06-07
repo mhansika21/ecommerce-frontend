@@ -1,0 +1,98 @@
+.order-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* SUCCESS ICON */
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 15px;
+  background: #22c55e;
+  color: #fff;
+  font-size: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITLE */
+.order-container h2 {
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+/* ORDER ID */
+.order-id {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.order-id span {
+  color: #ff4141;
+  font-weight: 700;
+}
+
+/* ADDRESS BOX */
+.address-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* STATUS BADGE */
+.status-badge {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #fff7ed;
+  color: #f97316;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-group button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: #ff4141;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-group button:hover {
+  background: #e53939;
+  transform: translateY(-2px);
+}
+
+.btn-group .secondary {
+  background: #111;
+}
+
+.btn-group .secondary:hover {
+  background: #333;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-weight: 500;
+}
