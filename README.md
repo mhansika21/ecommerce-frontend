@@ -23,6 +23,7 @@ A modern React-based e-commerce web application featuring product browsing, shop
 
 ## Technologies Used
 
+
 * React.js
 * React Router DOM
 * Context API
@@ -31,6 +32,7 @@ A modern React-based e-commerce web application featuring product browsing, shop
 * CSS3
 
 ---
+
 
 ## Project Structure
 
