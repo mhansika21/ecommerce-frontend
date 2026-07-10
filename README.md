@@ -187,4 +187,4 @@ Developed using React.js and modern frontend development practices.
 
 ## License
 
-This project is intended for educational and learning purposes.
+"""This project is intended for educational and learning purposes."""
